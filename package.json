@@ -1,0 +1,25 @@
+{
+  "name": "internship-records-api",
+  "version": "1.0.1",
+  "private": false,
+  "description": "Beginner-friendly Express REST API with SQLite persistence, validation, pagination and CRUD.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node --experimental-sqlite src/server.js",
+    "dev": "node --experimental-sqlite --watch src/server.js",
+    "db:init": "node --experimental-sqlite scripts/init-db.js",
+    "db:seed": "node --experimental-sqlite scripts/seed.js",
+    "test": "node --experimental-sqlite --test",
+    "test:watch": "node --experimental-sqlite --test --watch"
+  },
+  "engines": { "node": ">=22.5.0" },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "helmet": "^8.0.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "supertest": "^7.1.1"
+  }
+}

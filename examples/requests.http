@@ -1,0 +1,43 @@
+### Health
+GET http://localhost:3000/health
+
+### List with pagination and filters
+GET http://localhost:3000/api/internships?page=1&limit=10&search=intern&mode=Remote
+
+### Get one
+GET http://localhost:3000/api/internships/INT-101
+
+### Create
+POST http://localhost:3000/api/internships
+Content-Type: application/json
+
+{
+  "title": "Backend Intern",
+  "domain": "Full Stack Development",
+  "mode": "Remote",
+  "location": "India",
+  "skills": ["Node.js", "Express", "SQLite"],
+  "openings": 2,
+  "description": "Build and test REST APIs.",
+  "company": "Demo Company",
+  "application_url": "https://example.com/apply"
+}
+
+### Update (replace all editable fields)
+PUT http://localhost:3000/api/internships/INT-101
+Content-Type: application/json
+
+{
+  "title": "Frontend Developer Intern",
+  "domain": "Full Stack Development",
+  "mode": "Hybrid",
+  "location": "Nagpur",
+  "skills": ["HTML", "CSS", "JavaScript"],
+  "openings": 1,
+  "description": "Updated internship description.",
+  "company": "Demo Company",
+  "application_url": null
+}
+
+### Delete
+DELETE http://localhost:3000/api/internships/INT-101
